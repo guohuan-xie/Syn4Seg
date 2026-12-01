@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# compiled extensions
+*.so
+*.so.*
+
+# model weights and generated data
+*.pth
+*.pth.*
+*.ckpt
+*.npy
+*.npz
+
+# experiment outputs
+APE/exp/
+APE/initmodel/
+SABR/model/
+M2F/output/
+
+# regenerated prompt bank (300-1000 prompts per class)
+HDIG/generated_prompts.json
+
+# logs
+*.log
+events.out.tfevents.*

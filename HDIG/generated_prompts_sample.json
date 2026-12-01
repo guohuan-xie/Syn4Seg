@@ -1,0 +1,32 @@
+{
+  "pascal": {
+    "airplane": [
+      "A cargo airplane, such as a Boeing 747-8F, taking off from a runway at dusk. The airplane has a large hump near the cockpit, four powerful engines, and a white-and-gray livery with visible cargo markings. The runway lights are glowing, and the sky has shades of orange and purple.",
+      "A cargo airplane, such as an Antonov An-124, on a runway during dusk. The massive aircraft has a high T-tail, four turbofan engines, and its rear cargo ramp lowered, with ground crew nearby.",
+      "A cargo plane, like a Boeing 747 Freighter, loading packages through its nose door at a busy logistics hub. The aircraft has a white and brown livery with visible cargo containers inside. Workers and ground support vehicles are nearby under bright airport lights.",
+      "A cargo plane, such as a Boeing 747 Freighter, on a runway preparing for takeoff. The airplane has a large, bulbous nose door, a blue and white livery, and four massive turbofan engines. The scene includes airport lights and a slightly overcast sky.",
+      "A cargo plane, such as a Boeing 747-8F, on the tarmac with its nose loading door open. Workers are unloading pallets, and the scene includes airport vehicles and a dusk sky in the background."
+    ],
+    "bicycle": [
+      "A black mountain bike with rugged tires and a suspension fork, resting on a dirt trail in a forest. Mud splatters on the frame suggest recent off-road use.",
+      "A bright blue children's bicycle with training wheels and colorful streamers on the handlebars, placed on a grassy backyard lawn.",
+      "A bright blue children's bicycle with training wheels and colorful streamers on the handlebars, placed on a grassy lawn in a suburban backyard.",
+      "A bright blue children's bicycle with training wheels, a white basket, and colorful streamers on the handlebars, placed on a suburban driveway.",
+      "A bright blue children's bicycle with training wheels, a white basket, and colorful streamers on the handlebars, placed on a sunny suburban driveway."
+    ],
+    "bird": [
+      "A Bald Eagle in mid-flight against a clear blue sky, wings fully extended, showcasing its white head and tail feathers, with a mountainous landscape in the background.",
+      "A Bald Eagle in mid-flight against a clear blue sky, wings fully extended, white head and tail feathers clearly visible, sharp talons slightly curled.",
+      "A Bald Eagle in mid-flight against a clear blue sky, wings fully extended, white head and tail feathers gleaming in sunlight, sharp yellow talons visible.",
+      "A Bald Eagle in mid-flight, wings fully extended against a clear blue sky, showcasing its sharp talons and white head feathers.",
+      "A Bald Eagle in mid-flight, wings fully extended with distinct white head and tail feathers, dark brown body, and powerful talons visible against a clear blue sky."
+    ]
+  },
+  "coco": {
+    "person": [
+      "A business person in their late 30s standing in a modern office environment, wearing formal business attire, holding a tablet computer and looking thoughtfully out a window",
+      "A business professional in a modern office setting, standing confidently in front of a glass wall, professional portrait lighting.",
+      "A business professional in their thirties wearing a formal suit and tie, standing in a modern office environment holding a tablet computer, professional corporate setting, clean composition"
+    ]
+  }
+}
