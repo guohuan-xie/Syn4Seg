@@ -124,11 +124,16 @@ bash train_m2f.sh   # SPLIT / SHOT / CUDA_VISIBLE_DEVICES are set at the top of 
 
 ## Citation
 
+The manuscript is currently under review. Please cite the arXiv version:
+
 ```bibtex
-@article{xie2026syn4seg,
-  title   = {Make It Up: Fake Images, Real Gains in Generalized Few-shot Semantic Segmentation},
-  author  = {Xie, Guohuan and others},
-  journal = {IEEE Transactions on Multimedia},
-  year    = {2026}
+@misc{xie2026syn4seg,
+  title         = {Make It Up: Fake Images, Real Gains in Generalized Few-shot Semantic Segmentation},
+  author        = {Guohuan Xie and others},
+  year          = {2026},
+  eprint        = {XXXX.XXXXX},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
+
