@@ -18,7 +18,6 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IEEE%20TMM-Under%20Review-blueviolet" alt="IEEE TMM">
   <a href="https://arxiv.org/pdf/2603.27206"><img src="https://img.shields.io/badge/Preprint-PDF-blue" alt="Preprint PDF"></a>
   <a href="https://huggingface.co/stabilityai/stable-diffusion-3.5-large"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Generator-SD3.5--Large-yellow" alt="SD3.5-Large"></a>
   <a href="mailto:xieguohuan@mail.nankai.edu.cn"><img src="https://img.shields.io/badge/Contact-Email-green" alt="Contact Email"></a>
