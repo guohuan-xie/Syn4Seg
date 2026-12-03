@@ -347,9 +347,9 @@ def main_worker(rank: int, world_size: int, args, gpu_ids: List[int]) -> None:
         os.makedirs(save_dir, exist_ok=True)
 
         # ============ 后处理参数 ============
-        cosine_threshold = 0.6      # λ2: APF 阈值
-        reassign_threshold = 0.6    # λ3: APR 阈值
-        beta = 0.5                  # 融合参数：控制全局和局部原型的权重
+        cosine_threshold = 0.6      # λ_c: APF 阈值
+        reassign_threshold = 0.6    # λ_c: APR 阈值
+        beta = 0.7                  # 融合参数：控制全局和局部原型的权重
         novel_classes = list(range(16, 21))
 
         # ============ 掩码后处理配置 ============

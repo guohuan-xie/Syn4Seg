@@ -163,6 +163,14 @@ class ResNet(nn.Module):
         return x
 
 
+def _load_state_dict_compat(path):
+    """torch>=2.6 把 torch.load 的 weights_only 默认值改成了 True，显式关掉以保持原行为。"""
+    try:
+        return torch.load(path, weights_only=False)
+    except TypeError:
+        return torch.load(path)
+
+
 def resnet18(pretrained=False, **kwargs):
     """Constructs a ResNet-18 model.
     Args:
@@ -194,7 +202,7 @@ def resnet50(pretrained=False, **kwargs):
     if pretrained:
         # model.load_state_dict(model_zoo.load_url(model_urls['resnet50']))
         model_path = './initmodel/resnet50_v2.pth'
-        model.load_state_dict(torch.load(model_path), strict=False)
+        model.load_state_dict(_load_state_dict_compat(model_path), strict=False)
     return model
 
 
@@ -207,7 +215,7 @@ def resnet101(pretrained=False, **kwargs):
     if pretrained:
         # model.load_state_dict(model_zoo.load_url(model_urls['resnet101']))
         model_path = './initmodel/resnet101_v2.pth'
-        model.load_state_dict(torch.load(model_path), strict=False)
+        model.load_state_dict(_load_state_dict_compat(model_path), strict=False)
     return model
 
 
@@ -220,5 +228,5 @@ def resnet152(pretrained=False, **kwargs):
     if pretrained:
         # model.load_state_dict(model_zoo.load_url(model_urls['resnet152']))
         model_path = './initmodel/resnet152_v2.pth'
-        model.load_state_dict(torch.load(model_path), strict=False)
+        model.load_state_dict(_load_state_dict_compat(model_path), strict=False)
     return model
