@@ -135,7 +135,7 @@ bash train_m2f.sh             # Configure SPLIT, SHOT, and CUDA_VISIBLE_DEVICES 
 To reproduce the end-to-end cost breakdown, prompt-bank cosine statistics, and stage-wise mask quality on a single GPU (PASCAL-5<sup>i</sup> split 3):
 
 ```bash
-cd experiments/h800_one_split
+cd experiments/one_split
 ./run_all.sh
 ```
 

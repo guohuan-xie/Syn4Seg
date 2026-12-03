@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 把本机已有的权重就地配好，并生成 experiments/h800_one_split/config.env。
+# 把本机已有的权重就地配好，并生成 experiments/one_split/config.env。
 #
 # 做的事：
 #   1. 去掉权重文件多余的 .1 后缀（只动这三个实验需要的）

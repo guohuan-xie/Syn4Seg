@@ -11,7 +11,7 @@
 ## 一键跑
 
 ```bash
-cd experiments/h800_one_split
+cd experiments/one_split
 ./run_all.sh
 ```
 
