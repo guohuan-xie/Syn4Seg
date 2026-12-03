@@ -26,8 +26,8 @@
 </p>
 
 ## 🔥 News
-- **[2026.12]** Update the full pipeline, hyperparameter defaults ($\lambda_p=0.85, \lambda_c=0.6, \beta=0.7, \delta=5$), and one-split evaluation scripts in [`experiments/h800_one_split/`](experiments/h800_one_split/).
-- **[2026.03]** Release the preprint on [arXiv (2603.27206)](https://arxiv.org/pdf/2603.27206) and the official codebase of **Syn4Seg**.
+- **[2026.03]** Paper released on [arXiv (2603.27206)](https://arxiv.org/pdf/2603.27206).
+- **[2026.12]** Code released.
 
 ## 🔍 Overview
 **Syn4Seg** is a generation-enhanced framework for Generalized Few-shot Semantic Segmentation (GFSS). It expands novel-class coverage via **High-quality Diverse Image Generation (HDIG)**, repairs noisy initial pseudo-masks through support-guided **Adaptive Pseudo-label Enhancement (APE: APF + APR)**, sharpens object contours with **SAM-based Boundary Refinement (SABR)**, and trains **Mask2Former** on the resulting mixed dataset with zero additional test-time overhead.
